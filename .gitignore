@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+.idea/
+.vscode/
+.DS_Store
+.env
+.env.*
+# Dataset, subject-level predictions and trained models are never release assets.
+data/
+output/
+artifacts/
+*.pt
+*.pth
+*.npz
+*.npy
+*.joblib
+*.pkl
+*.log

@@ -1,0 +1,66 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying paper below."
+type: software
+title: "motion-digit-leakage: reproducible smartphone-motion experiments"
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/Arritmic/motion-digit-leakage"
+authors:
+  - family-names: Álvarez Casado
+    given-names: Constantino
+    orcid: "https://orcid.org/0000-0002-3052-4759"
+preferred-citation:
+  type: article
+  title: "Handwritten Digit Leakage from Smartphone Motion Sensors Across Unseen Users and Phone Models"
+  authors:
+    - family-names: Álvarez Casado
+      given-names: Constantino
+      orcid: "https://orcid.org/0000-0002-3052-4759"
+    - family-names: Rantahalvari
+      given-names: Erkka
+    - family-names: Pedone
+      given-names: Matteo
+      orcid: "https://orcid.org/0000-0003-4570-7264"
+    - family-names: Matilainen
+      given-names: Matti
+    - family-names: Lage Cañellas
+      given-names: Manuel
+      orcid: "https://orcid.org/0000-0002-4917-340X"
+    - family-names: Nguyen
+      given-names: Le
+      orcid: "https://orcid.org/0000-0001-7765-1483"
+    - family-names: Hosio
+      given-names: Simo
+      orcid: "https://orcid.org/0000-0002-9609-0965"
+    - family-names: Silvén
+      given-names: Olli
+      orcid: "https://orcid.org/0000-0002-2661-804X"
+    - family-names: Bordallo López
+      given-names: Miguel
+      orcid: "https://orcid.org/0000-0002-5707-9085"
+  journal: "arXiv preprint arXiv:2609.32117"
+  year: 2026
+  url: "https://arxiv.org/abs/2609.32117"
+  identifiers:
+    - type: other
+      value: "arXiv:2609.32117"
+      description: "arXiv preprint"
+references:
+  - type: article
+    title: "BeCAPTCHA: Behavioral bot detection using touchscreen and mobile sensors benchmarked on HuMIdb"
+    authors:
+      - family-names: Acien
+        given-names: Alejandro
+      - family-names: Morales
+        given-names: Aythami
+      - family-names: Fierrez
+        given-names: Julian
+      - family-names: Vera-Rodriguez
+        given-names: Ruben
+      - family-names: Delgado-Mohatar
+        given-names: Oscar
+    journal: "Engineering Applications of Artificial Intelligence"
+    volume: 98
+    start: 104058
+    year: 2021
+    doi: "10.1016/j.engappai.2020.104058"

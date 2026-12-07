@@ -1,0 +1,13 @@
+# Reference environment observed during release preparation (Python 3.12).
+# Install an appropriate PyTorch 2.8.0 CUDA/CPU wheel before using these pins.
+# These are direct dependency pins, not a complete platform-independent lockfile.
+numpy==2.3.5
+pandas==2.3.3
+scipy==1.18.1
+scikit-learn==1.7.2
+sktime==0.40.1
+numba==0.67.0
+torch==2.8.0
+xgboost==3.0.5
+matplotlib==3.11.1
+PyYAML==6.0.3

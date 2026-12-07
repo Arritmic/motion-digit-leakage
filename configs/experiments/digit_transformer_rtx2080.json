@@ -1,0 +1,20 @@
+{
+  "seed": 2026,
+  "patch_size": 8,
+  "stride": 4,
+  "width": 64,
+  "heads": 4,
+  "layers": 2,
+  "dropout": 0.15,
+  "epochs": 40,
+  "patience": 8,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "weight_decay": 0.01,
+  "label_smoothing": 0.05,
+  "inner_fraction": 0.15,
+  "amp": true,
+  "position": "sinusoidal",
+  "sensor_embedding": true,
+  "drop_channels": []
+}

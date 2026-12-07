@@ -1,0 +1,18 @@
+experiment:
+  name: paper-digit-motion
+  seed: 2026
+  deterministic: true
+data:
+  root: data/HuMI
+  subject_pattern: '*'
+  session_pattern: 'Sesion*'
+  tasks: [FINGER_0, FINGER_1, FINGER_2, FINGER_3, FINGER_4, FINGER_5, FINGER_6, FINGER_7, FINGER_8, FINGER_9]
+  sensors: [sensor_nacc.csv, sensor_lacc.csv, sensor_gyro.csv, sensor_grav.csv]
+split:
+  strategy: subject_holdout
+  train: 0.70
+  validation: 0.15
+  test: 0.15
+  seed: 2026
+output:
+  root: output

@@ -8,7 +8,7 @@ Reproduction code for the paper **Handwritten Digit Leakage from Smartphone Moti
 
 **Repository and code:** Constantino Álvarez Casado, with assistance from ChatGPT Codex and Claude Opus 5.
 
-**Paper status:** unpublished manuscript (2026). It has no arXiv identifier or DOI yet.
+**Paper:** preprint available at [arXiv:2609.32117](https://arxiv.org/abs/2609.32117) (2026).
 
 Can smartphone motion reveal which digit a person writes on the screen? This repository measures that leakage in HuMIdb using accelerometer, linear-acceleration, gyroscope and gravity signals. It contains the experiments reported in the manuscript—not the wider exploratory research workspace.
 
@@ -108,14 +108,14 @@ The repository contains only the experiments reported in the paper. Tests and pa
 
 ## Citation
 
-Please cite the manuscript when using this code. [CITATION.cff](CITATION.cff) supplies GitHub's citation metadata; [citation.bib](citation.bib) is also included. Update the citation when a public preprint or publication becomes available.
+Please cite the paper when using this code. The preprint is available at [arXiv:2609.32117](https://arxiv.org/abs/2609.32117). [CITATION.cff](CITATION.cff) supplies the citation metadata for GitHub, and [citation.bib](citation.bib) holds the same entry.
 
 ```bibtex
-@unpublished{alvarezcasado2026motiondigitleakage,
-  title  = {Handwritten Digit Leakage from Smartphone Motion Sensors Across Unseen Users and Phone Models},
-  author = {Álvarez Casado, Constantino and Bordallo López, Miguel},
-  year   = {2026},
-  note   = {Unpublished manuscript}
+@article{casado2026handwritten,
+  title={Handwritten Digit Leakage from Smartphone Motion Sensors Across Unseen Users and Phone Models},
+  author={Casado, Constantino {\'A}lvarez and Rantahalvari, Erkka and Pedone, Matteo and Matilainen, Matti and Ca{\~n}ellas, Manuel Lage and Nguyen, Le and Hosio, Simo and Silv{\'e}n, Olli and L{\'o}pez, Miguel Bordallo},
+  journal={arXiv preprint arXiv:2609.32117},
+  year={2026}
 }
 ```
 
